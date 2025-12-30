@@ -6,15 +6,15 @@ void updatelogs(int logs[]){
 	int log;
 	printf("\nEnter logs ID (enter 0 to exit)\n");
 	while (1){
-		for (int i=9;i>0;i--){
-			logs[i] = logs[i-1];
-		}
 		printf(" : ");
 		scanf("%d",&log);
 		if (log == 0){
 			break;
 		}
 		else{
+			for (int i=9;i>0;i--){
+				logs[i] = logs[i-1];
+			}
 			logs[0] = log;
 		}
 	}
